@@ -1,58 +1,61 @@
-# GitHub镜像代理测速结果 (2026.11.28)
+# GitHub镜像代理测速结果 (2026.11.29)
 # 最低速度要求: 150 KB/s
 
 # 原始代理列表 (按速度降序)
-https://ghfast.top/https://github.com # 22191.90 KB/s
-https://cdn.crashmc.com/https://github.com # 17964.03 KB/s
-https://gh.monlor.com/https://github.com # 15304.21 KB/s
-https://edgeone.gh-proxy.org/https://github.com # 13035.74 KB/s
-https://hk.gh-proxy.org/https://github.com # 12985.23 KB/s
-https://gh-proxy.org/https://github.com # 12973.12 KB/s
-https://fastgit.cc/https://github.com # 12818.09 KB/s
-https://cdn.gh-proxy.org/https://github.com # 12194.71 KB/s
-https://github.ednovas.xyz/https://github.com # 11824.32 KB/s
-https://git.yylx.win/https://github.com # 7599.67 KB/s
-https://hub.glowp.xyz/https://github.com # 3899.00 KB/s
-https://ghproxy.monkeyray.net/https://github.com # 2027.63 KB/s
-https://ghproxy.it/https://github.com # 1582.51 KB/s
-https://ghproxy.net/https://github.com # 604.01 KB/s
+https://cdn.crashmc.com/https://github.com # 20784.98 KB/s
+https://gh.monlor.com/https://github.com # 17487.01 KB/s
+https://fastgit.cc/https://github.com # 15545.12 KB/s
+https://edgeone.gh-proxy.org/https://github.com # 12953.31 KB/s
+https://cdn.gh-proxy.org/https://github.com # 12946.19 KB/s
+https://gh-proxy.org/https://github.com # 12920.16 KB/s
+https://hk.gh-proxy.org/https://github.com # 12916.66 KB/s
+https://ghfast.top/https://github.com # 12679.63 KB/s
+https://git.yylx.win/https://github.com # 9342.95 KB/s
+https://ghproxy.it/https://github.com # 6449.27 KB/s
+https://github.ednovas.xyz/https://github.com # 4256.41 KB/s
+https://hub.glowp.xyz/https://github.com # 3533.36 KB/s
+https://ghproxy.monkeyray.net/https://github.com # 1734.05 KB/s
+https://proxy.yaoyaoling.net/https://github.com # 286.38 KB/s
+https://ghproxy.net/https://github.com # 257.14 KB/s
 https://oc2gh.ch3ng.top # 自建OC2代理
 https://github.com # 直连
 ============================================================
 # C#格式
 private static readonly string[] proxyList = [
-    "https://ghfast.top/https://github.com",  // 22191.90 KB/s
-    "https://cdn.crashmc.com/https://github.com",  // 17964.03 KB/s
-    "https://gh.monlor.com/https://github.com",  // 15304.21 KB/s
-    "https://edgeone.gh-proxy.org/https://github.com",  // 13035.74 KB/s
-    "https://hk.gh-proxy.org/https://github.com",  // 12985.23 KB/s
-    "https://gh-proxy.org/https://github.com",  // 12973.12 KB/s
-    "https://fastgit.cc/https://github.com",  // 12818.09 KB/s
-    "https://cdn.gh-proxy.org/https://github.com",  // 12194.71 KB/s
-    "https://github.ednovas.xyz/https://github.com",  // 11824.32 KB/s
-    "https://git.yylx.win/https://github.com",  // 7599.67 KB/s
-    "https://hub.glowp.xyz/https://github.com",  // 3899.00 KB/s
-    "https://ghproxy.monkeyray.net/https://github.com",  // 2027.63 KB/s
-    "https://ghproxy.it/https://github.com",  // 1582.51 KB/s
-    "https://ghproxy.net/https://github.com",  // 604.01 KB/s
+    "https://cdn.crashmc.com/https://github.com",  // 20784.98 KB/s
+    "https://gh.monlor.com/https://github.com",  // 17487.01 KB/s
+    "https://fastgit.cc/https://github.com",  // 15545.12 KB/s
+    "https://edgeone.gh-proxy.org/https://github.com",  // 12953.31 KB/s
+    "https://cdn.gh-proxy.org/https://github.com",  // 12946.19 KB/s
+    "https://gh-proxy.org/https://github.com",  // 12920.16 KB/s
+    "https://hk.gh-proxy.org/https://github.com",  // 12916.66 KB/s
+    "https://ghfast.top/https://github.com",  // 12679.63 KB/s
+    "https://git.yylx.win/https://github.com",  // 9342.95 KB/s
+    "https://ghproxy.it/https://github.com",  // 6449.27 KB/s
+    "https://github.ednovas.xyz/https://github.com",  // 4256.41 KB/s
+    "https://hub.glowp.xyz/https://github.com",  // 3533.36 KB/s
+    "https://ghproxy.monkeyray.net/https://github.com",  // 1734.05 KB/s
+    "https://proxy.yaoyaoling.net/https://github.com",  // 286.38 KB/s
+    "https://ghproxy.net/https://github.com",  // 257.14 KB/s
     "https://oc2gh.ch3ng.top", //OC2代理
     "https://github.com", //直连
 ];
 ============================================================
 # WPF格式
-<ComboBoxItem Content="https://ghfast.top/https://github.com"/>
 <ComboBoxItem Content="https://cdn.crashmc.com/https://github.com"/>
 <ComboBoxItem Content="https://gh.monlor.com/https://github.com"/>
-<ComboBoxItem Content="https://edgeone.gh-proxy.org/https://github.com"/>
-<ComboBoxItem Content="https://hk.gh-proxy.org/https://github.com"/>
-<ComboBoxItem Content="https://gh-proxy.org/https://github.com"/>
 <ComboBoxItem Content="https://fastgit.cc/https://github.com"/>
+<ComboBoxItem Content="https://edgeone.gh-proxy.org/https://github.com"/>
 <ComboBoxItem Content="https://cdn.gh-proxy.org/https://github.com"/>
-<ComboBoxItem Content="https://github.ednovas.xyz/https://github.com"/>
+<ComboBoxItem Content="https://gh-proxy.org/https://github.com"/>
+<ComboBoxItem Content="https://hk.gh-proxy.org/https://github.com"/>
+<ComboBoxItem Content="https://ghfast.top/https://github.com"/>
 <ComboBoxItem Content="https://git.yylx.win/https://github.com"/>
+<ComboBoxItem Content="https://ghproxy.it/https://github.com"/>
+<ComboBoxItem Content="https://github.ednovas.xyz/https://github.com"/>
 <ComboBoxItem Content="https://hub.glowp.xyz/https://github.com"/>
 <ComboBoxItem Content="https://ghproxy.monkeyray.net/https://github.com"/>
-<ComboBoxItem Content="https://ghproxy.it/https://github.com"/>
+<ComboBoxItem Content="https://proxy.yaoyaoling.net/https://github.com"/>
 <ComboBoxItem Content="https://ghproxy.net/https://github.com"/>
 <ComboBoxItem Content="https://oc2gh.ch3ng.top"/>
 <ComboBoxItem Content="https://github.com"/>
